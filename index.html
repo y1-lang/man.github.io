@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centre de Formation Informatique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="formation.html">Formation</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <h1><Center>PRESENTATION D'UN CENTRE DE FORMATION INFORMATIQUE</Center></h1>
+    <h2>Nos formations</h2>
+    <ol>
+        <li>Formation en développement web</li>
+        <li>Formation en cybersécurité</li>
+        <li>Formation en intelligence artificielle</li>
+    </ol>
+     <h2>Détails des Formations</h2>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Nom de la Formation</th>
+                <th>Durée</th>
+                <th>Niveau</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Développement Web</td>
+                <td>3 mois</td>
+                <td>Débutant</td>
+            </tr>
+            <tr>
+                <td>Cybersécurité</td>
+                <td>6 mois</td>
+                <td>Intermédiaire</td>
+            </tr>
+            <tr>
+                <td>Intelligence Artificielle</td>
+                <td>4 mois</td>
+                <td>Avancé</td>
+            </tr>
+        </tbody>
+    </table>
+    <div class="container">
+        <div class="texte">
+            <h3>Pourquoi choisir notre centre de formation ?</h3>
+            <p>notre centre de formation propose des cours de haute qualité, dispensés par des experts du secteur, avec un accompagnement personnalisé pour chaque apprenant.</p>
+        </div>
+        <div class="image">
+            <img src="../formation-en-informatique.gif" alt="Centre de formation informatique" width="300" height="200">
+        </div>
+    </div>
+    <form action="#" method="POST">
+        <h2>Formulaire de Contact</h2>
+        
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" name="nom" required><br><br>
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" placeholder="exemple@gmail.com" required><br><br>
+
+        <label for="telephone">Téléphone :</label>
+        <input type="tel" id="telephone" name="telephone"><br><br>
+
+        <label for="formation">Formation intéressée :</label>
+        <select id="formation" name="formation" required>
+            <option value="">-- Sélectionnez une formation --</option>
+            <option value="web">Développement Web</option>
+            <option value="cyber">Cybersécurité</option>
+            <option value="ia">Intelligence Artificielle</option>
+        </select><br><br>
+
+        <label for="message">Message :</label>
+        <textarea id="message" name="message" required></textarea><br><br>
+
+        <center><button type="submit">Envoyer</button></center>
+    </form>
+    <a href="#top" id="top-link">Revenir en Haut de la page</a>
+</body>
+</html>

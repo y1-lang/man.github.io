@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formations - Centre de Formation Informatique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="top"></div>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="formation.html">Formation</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <h1>Nos Formations</h1>
+
+    <h2>Catalogue Complet des Formations</h2>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Nom de la Formation</th>
+                <th>Durée</th>
+                <th>Niveau</th>
+                <th>Prix</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Développement Web (HTML, CSS)</td>
+                <td>3 mois</td>
+                <td>Débutant</td>
+                <td>1 500 €</td>
+            </tr>
+            <tr>
+                <td>Cybersécurité Avancée</td>
+                <td>6 mois</td>
+                <td>Intermédiaire</td>
+                <td>2 500 €</td>
+            </tr>
+            <tr>
+                <td>Intelligence Artificielle et Machine Learning</td>
+                <td>4 mois</td>
+                <td>Avancé</td>
+                <td>2 000 €</td>
+            </tr>
+            <tr>
+                <td>Python pour la Data Science</td>
+                <td>3 mois</td>
+                <td>Intermédiaire</td>
+                <td>1 800 €</td>
+            </tr>
+            <tr>
+                <td>Administration Réseaux</td>
+                <td>5 mois</td>
+                <td>Intermédiaire</td>
+                <td>2 200 €</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Détails des Formations Principales</h2>
+
+    <div class="container">
+        <div class="texte">
+            <h3>Développement Web</h3>
+            <p>Apprenez à créer des sites web modernes et responsifs avec HTML5, CSS3 et JavaScript. Cette formation couvre les bases et les techniques avancées du développement frontend.</p>
+            <p><strong>Prérequis :</strong> Aucun</p>
+            <p><strong>Certification :</strong> Oui</p>
+        </div>
+        <div class="image">
+            <img src="../download" alt="Développement Web" width="300" height="200">
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="texte">
+            <h3>Cybersécurité</h3>
+            <p>Maîtrisez les principes de sécurité informatique, la protection des données et les techniques de défense contre les cybermenaces. Une formation essentielle dans le contexte actuel.</p>
+            <p><strong>Prérequis :</strong> Connaissances en réseaux informatiques</p>
+            <p><strong>Certification :</strong> Oui</p>
+        </div>
+        <div class="image">
+            <img src="../cybersecurité.webp" alt="Cybersécurité" width="300" height="200">
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="texte">
+            <h3>Intelligence Artificielle</h3>
+            <p>Découvrez le machine learning, les réseaux de neurones et les applications pratiques de l'IA. Une formation pour les développeurs souhaitant se spécialiser dans ce domaine.</p>
+            <p><strong>Prérequis :</strong> Connaissances en Python</p>
+            <p><strong>Certification :</strong> Oui</p>
+        </div>
+        <div class="image">
+            <img src="../intelligence artificielle" alt="Intelligence Artificielle" width="300" height="200">
+        </div>
+    </div>
+
+    <a href="#top" id="top-link">↑ Haut</a>
+
+    <script>
+        const topLink = document.getElementById('top-link');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                topLink.classList.add('show');
+            } else {
+                topLink.classList.remove('show');
+            }
+        });
+    </script>
+</body>
+</html>
